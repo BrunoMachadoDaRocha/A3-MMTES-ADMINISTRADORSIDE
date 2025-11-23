@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunka3_mmtes"]=self["webpackChunka3_mmtes"]||[]).push([[594],{603:function(n,t,u){u.r(t),u.d(t,{default:function(){return o}});var a=u(6768);const e={class:"about"};function s(n,t){return(0,a.uX)(),(0,a.CE)("div",e,[...t[0]||(t[0]=[(0,a.Lk)("h1",null,"This is an about page",-1)])])}var r=u(1241);const c={},i=(0,r.A)(c,[["render",s]]);var o=i}}]);
+//# sourceMappingURL=about.c53c2979.js.map
